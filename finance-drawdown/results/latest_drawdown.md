@@ -1,13 +1,13 @@
 # BTD radar drawdowns
 
-Generato UTC: 2026-11-30T20:26:51+00:00
+Generato UTC: 2026-12-02T04:50:21+00:00
 
 Asset riusciti: 25 / 27
 
 | # | Asset | Categoria | Ticker | ISIN | Ultimo close | Data | ATH 52w | DD 52w | ATH assoluto | DD assoluto |
 |---:|---|---|---|---|---:|---|---:|---:|---:|---:|
-| 27 | Ethereum | Crypto | `ETH-EUR` | da verificare | 1489.290039 | 2026-11-30 | 2947.686035 | -49.476% | 4300.855469 | -65.3722% |
-| 26 | Bitcoin | Crypto | `BTC-EUR` | da verificare | 53254.53125 | 2026-11-30 | 84056.09375 | -36.6441% | 107745.132812 | -50.5736% |
+| 27 | Ethereum | Crypto | `ETH-EUR` | da verificare | 1540.689941 | 2026-12-02 | 2947.686035 | -47.7322% | 4300.855469 | -64.1771% |
+| 26 | Bitcoin | Crypto | `BTC-EUR` | da verificare | 55356.0 | 2026-12-02 | 84056.09375 | -34.144% | 107745.132812 | -48.6232% |
 | 21 | MSCI Korea | Asia tech | `IKOR.L` | da verificare | 7901.5 | 2026-11-30 | 11932.0 | -33.7789% | 11932.0 | -33.7789% |
 | 25 | Oro | Real asset | `SGLN.L` | da verificare | 5405.0 | 2026-11-30 | 7810.0 | -30.7939% | 7810.0 | -30.7939% |
 | 24 | Rio Tinto / Materials | Materials | `RIO.PA` | da verificare | 24.77 | 2026-11-30 | 31.9 | -22.3511% | 31.9 | -22.3511% |
