@@ -1,36 +1,36 @@
 # BTD radar drawdowns
 
-Generato UTC: 2026-12-03T09:17:46+00:00
+Generato UTC: 2026-12-04T16:14:55+00:00
 
 Asset riusciti: 25 / 27
 
 | # | Asset | Categoria | Ticker | ISIN | Ultimo close | Data | ATH 52w | DD 52w | ATH assoluto | DD assoluto |
 |---:|---|---|---|---|---:|---|---:|---:|---:|---:|
-| 27 | Ethereum | Crypto | `ETH-EUR` | da verificare | 1445.97998 | 2026-12-03 | 2947.686035 | -50.9453% | 4300.855469 | -66.3792% |
-| 26 | Bitcoin | Crypto | `BTC-EUR` | da verificare | 51561.699219 | 2026-12-03 | 84056.09375 | -38.658% | 107745.132812 | -52.1448% |
-| 25 | Oro | Real asset | `SGLN.L` | da verificare | 5471.324219 | 2026-12-03 | 7810.0 | -29.9446% | 7810.0 | -29.9446% |
-| 21 | MSCI Korea | Asia tech | `IKOR.L` | da verificare | 8415.847656 | 2026-12-03 | 11932.0 | -29.4683% | 11932.0 | -29.4683% |
-| 24 | Rio Tinto / Materials | Materials | `RIO.PA` | da verificare | 24.0 | 2026-12-03 | 31.9 | -24.7649% | 31.9 | -24.7649% |
-| 20 | MSCI Taiwan | Asia tech | `ITWN.L` | da verificare | 13264.0 | 2026-12-03 | 16617.0 | -20.1781% | 16617.0 | -20.1781% |
-| 16 | MSCI Emerging Markets | Emergenti | `EIMI.L` | da verificare | 49.369999 | 2026-12-03 | 60.549999 | -18.4641% | 60.549999 | -18.4641% |
-| 17 | Emerging Markets ex China | Emergenti | `EMXC.L` | da verificare | 43.035 | 2026-12-03 | 51.610001 | -16.615% | 51.610001 | -16.615% |
-| 9 | STOXX Europe 600 Value | Europa value | `EXV1.DE` | da verificare | 38.549999 | 2026-12-03 | 43.435001 | -11.2467% | 43.435001 | -11.2467% |
-| 18 | MSCI India | Emergenti paese | `NDIA.L` | da verificare | 9.385 | 2026-12-03 | 10.48 | -10.4485% | 10.742 | -12.6327% |
-| 5 | MSCI World Value | World factor | `IWVL.L` | da verificare | 75.449997 | 2026-12-03 | 83.858582 | -10.0271% | 83.858582 | -10.0271% |
-| 3 | Nasdaq 100 | USA growth | `SXRV.DE` | da verificare | 1452.0 | 2026-12-03 | 1602.599976 | -9.3972% | 1602.599976 | -9.3972% |
-| 10 | FTSE 100 | UK | `ISF.L` | da verificare | 1070.599976 | 2026-12-03 | 1148.400024 | -6.7746% | 1148.400024 | -6.7746% |
-| 23 | World Energy | Settore ciclico | `WENS.L` | da verificare | 7.777 | 2026-12-03 | 8.335 | -6.6947% | 8.335 | -6.6947% |
-| 13 | FTSE MIB | Europa paese | `CSMIB.MI` | da verificare | 253.800003 | 2026-12-03 | 269.149994 | -5.7031% | 269.149994 | -5.7031% |
-| 6 | MSCI World Quality | World factor | `IWQU.L` | da verificare | 87.75 | 2026-12-03 | 91.769997 | -4.3805% | 91.769997 | -4.3805% |
-| 12 | DAX | Europa paese | `EXS1.DE` | da verificare | 213.149994 | 2026-12-03 | 222.449997 | -4.1807% | 222.449997 | -4.1807% |
-| 11 | FTSE 250 | UK | `MIDD.L` | da verificare | 2248.774902 | 2026-12-03 | 2331.5 | -3.5481% | 2331.5 | -3.5481% |
-| 22 | World Health Care | Settore difensivo | `WHEA.L` | da verificare | 78.050003 | 2026-12-03 | 80.82 | -3.4274% | 80.82 | -3.4274% |
-| 4 | Russell 2000 | USA small cap | `IUS3.DE` | da verificare | 103.5 | 2026-12-03 | 106.68 | -2.9809% | 106.68 | -2.9809% |
-| 2 | S&P 500 | USA core | `VUAA.DE` | da verificare | 132.080002 | 2026-12-03 | 135.490005 | -2.5168% | 135.490005 | -2.5168% |
-| 1 | FTSE All-World / MSCI ACWI | Globale core | `VWCE.DE` | da verificare | 170.199997 | 2026-12-03 | 173.960007 | -2.1614% | 173.960007 | -2.1614% |
-| 7 | MSCI World Minimum Volatility | World factor | `MVOL.L` | da verificare | 80.169998 | 2026-12-03 | 81.879997 | -2.0884% | 81.879997 | -2.0884% |
-| 8 | STOXX Europe 600 | Europa core | `EXSA.DE` | da verificare | 65.300003 | 2026-12-03 | 66.230003 | -1.4042% | 66.230003 | -1.4042% |
-| 14 | SMI | Europa difensivo | `CSSMI.SW` | da verificare | 157.220001 | 2026-12-03 | 158.080002 | -0.544% | 158.080002 | -0.544% |
+| 27 | Ethereum | Crypto | `ETH-EUR` | da verificare | 1441.47998 | 2026-12-04 | 2947.686035 | -51.0979% | 4300.855469 | -66.4839% |
+| 26 | Bitcoin | Crypto | `BTC-EUR` | da verificare | 47340.699219 | 2026-12-04 | 84056.09375 | -43.6796% | 107745.132812 | -56.0623% |
+| 21 | MSCI Korea | Asia tech | `IKOR.L` | da verificare | 8150.0 | 2026-12-04 | 11932.0 | -31.6963% | 11932.0 | -31.6963% |
+| 25 | Oro | Real asset | `SGLN.L` | da verificare | 5570.399902 | 2026-12-04 | 7810.0 | -28.6761% | 7810.0 | -28.6761% |
+| 24 | Rio Tinto / Materials | Materials | `RIO.PA` | da verificare | 23.385 | 2026-12-04 | 31.9 | -26.6928% | 31.9 | -26.6928% |
+| 20 | MSCI Taiwan | Asia tech | `ITWN.L` | da verificare | 12842.0 | 2026-12-04 | 16617.0 | -22.7177% | 16617.0 | -22.7177% |
+| 16 | MSCI Emerging Markets | Emergenti | `EIMI.L` | da verificare | 48.52 | 2026-12-04 | 60.549999 | -19.8679% | 60.549999 | -19.8679% |
+| 17 | Emerging Markets ex China | Emergenti | `EMXC.L` | da verificare | 41.939999 | 2026-12-04 | 51.610001 | -18.7367% | 51.610001 | -18.7367% |
+| 9 | STOXX Europe 600 Value | Europa value | `EXV1.DE` | da verificare | 38.025002 | 2026-12-04 | 43.435001 | -12.4554% | 43.435001 | -12.4554% |
+| 3 | Nasdaq 100 | USA growth | `SXRV.DE` | da verificare | 1430.199951 | 2026-12-04 | 1602.599976 | -10.7575% | 1602.599976 | -10.7575% |
+| 18 | MSCI India | Emergenti paese | `NDIA.L` | da verificare | 9.465 | 2026-12-04 | 10.48 | -9.6851% | 10.742 | -11.8879% |
+| 5 | MSCI World Value | World factor | `IWVL.L` | da verificare | 75.919998 | 2026-12-04 | 83.858582 | -9.4666% | 83.858582 | -9.4666% |
+| 23 | World Energy | Settore ciclico | `WENS.L` | da verificare | 7.675 | 2026-12-04 | 8.335 | -7.9184% | 8.335 | -7.9184% |
+| 10 | FTSE 100 | UK | `ISF.L` | da verificare | 1074.800049 | 2026-12-04 | 1148.400024 | -6.4089% | 1148.400024 | -6.4089% |
+| 13 | FTSE MIB | Europa paese | `CSMIB.MI` | da verificare | 252.5 | 2026-12-04 | 269.149994 | -6.1861% | 269.149994 | -6.1861% |
+| 6 | MSCI World Quality | World factor | `IWQU.L` | da verificare | 87.449997 | 2026-12-04 | 91.769997 | -4.7074% | 91.769997 | -4.7074% |
+| 12 | DAX | Europa paese | `EXS1.DE` | da verificare | 213.949997 | 2026-12-04 | 222.449997 | -3.8211% | 222.449997 | -3.8211% |
+| 2 | S&P 500 | USA core | `VUAA.DE` | da verificare | 130.820007 | 2026-12-04 | 135.490005 | -3.4467% | 135.490005 | -3.4467% |
+| 1 | FTSE All-World / MSCI ACWI | Globale core | `VWCE.DE` | da verificare | 168.679993 | 2026-12-04 | 173.960007 | -3.0352% | 173.960007 | -3.0352% |
+| 11 | FTSE 250 | UK | `MIDD.L` | da verificare | 2268.0 | 2026-12-04 | 2331.5 | -2.7236% | 2331.5 | -2.7236% |
+| 4 | Russell 2000 | USA small cap | `IUS3.DE` | da verificare | 104.139999 | 2026-12-04 | 106.68 | -2.381% | 106.68 | -2.381% |
+| 22 | World Health Care | Settore difensivo | `WHEA.L` | da verificare | 79.050003 | 2026-12-04 | 80.82 | -2.19% | 80.82 | -2.19% |
+| 8 | STOXX Europe 600 | Europa core | `EXSA.DE` | da verificare | 65.379997 | 2026-12-04 | 66.230003 | -1.2834% | 66.230003 | -1.2834% |
+| 7 | MSCI World Minimum Volatility | World factor | `MVOL.L` | da verificare | 81.07 | 2026-12-04 | 81.879997 | -0.9892% | 81.879997 | -0.9892% |
+| 14 | SMI | Europa difensivo | `CSSMI.SW` | da verificare | 157.860001 | 2026-12-04 | 158.080002 | -0.1392% | 158.080002 | -0.1392% |
 
 ## Falliti
 
