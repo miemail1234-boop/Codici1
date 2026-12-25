@@ -1,13 +1,13 @@
 # BTD radar drawdowns
 
-Generato UTC: 2026-12-24T14:59:48+00:00
+Generato UTC: 2026-12-25T14:59:51+00:00
 
 Asset riusciti: 25 / 27
 
 | # | Asset | Categoria | Ticker | ISIN | Ultimo close | Data | ATH 52w | DD 52w | ATH assoluto | DD assoluto |
 |---:|---|---|---|---|---:|---|---:|---:|---:|---:|
-| 27 | Ethereum | Crypto | `ETH-EUR` | da verificare | 1469.939941 | 2026-12-24 | 2915.042725 | -49.574% | 4300.855469 | -65.8221% |
-| 26 | Bitcoin | Crypto | `BTC-EUR` | da verificare | 45734.058594 | 2026-12-24 | 84056.09375 | -45.591% | 107745.132812 | -57.5535% |
+| 27 | Ethereum | Crypto | `ETH-EUR` | da verificare | 1472.530029 | 2026-12-25 | 2915.042725 | -49.4851% | 4300.855469 | -65.7619% |
+| 26 | Bitcoin | Crypto | `BTC-EUR` | da verificare | 46257.78125 | 2026-12-25 | 84056.09375 | -44.968% | 107745.132812 | -57.0674% |
 | 21 | MSCI Korea | Asia tech | `IKOR.L` | da verificare | 8059.5 | 2026-12-24 | 11932.0 | -32.4547% | 11932.0 | -32.4547% |
 | 25 | Oro | Real asset | `SGLN.L` | da verificare | 5519.0 | 2026-12-24 | 7810.0 | -29.3342% | 7810.0 | -29.3342% |
 | 20 | MSCI Taiwan | Asia tech | `ITWN.L` | da verificare | 12109.0 | 2026-12-24 | 16617.0 | -27.1288% | 16617.0 | -27.1288% |

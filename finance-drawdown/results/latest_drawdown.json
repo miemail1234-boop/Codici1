@@ -23,7 +23,7 @@
     "drawdown_from_52w_high_pct": -2.0694,
     "rows_used": 1882,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:28+00:00"
+    "generated_at_utc": "2026-12-25T14:59:32+00:00"
   },
   {
     "n": 2,
@@ -49,7 +49,7 @@
     "drawdown_from_52w_high_pct": -1.7123,
     "rows_used": 501,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:28+00:00"
+    "generated_at_utc": "2026-12-25T14:59:32+00:00"
   },
   {
     "n": 3,
@@ -75,7 +75,7 @@
     "drawdown_from_52w_high_pct": -7.0261,
     "rows_used": 4166,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:28+00:00"
+    "generated_at_utc": "2026-12-25T14:59:32+00:00"
   },
   {
     "n": 4,
@@ -101,7 +101,7 @@
     "drawdown_from_52w_high_pct": -5.0056,
     "rows_used": 4730,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:29+00:00"
+    "generated_at_utc": "2026-12-25T14:59:33+00:00"
   },
   {
     "n": 5,
@@ -127,7 +127,7 @@
     "drawdown_from_52w_high_pct": -9.9794,
     "rows_used": 3088,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:29+00:00"
+    "generated_at_utc": "2026-12-25T14:59:33+00:00"
   },
   {
     "n": 6,
@@ -153,7 +153,7 @@
     "drawdown_from_52w_high_pct": -5.0888,
     "rows_used": 3088,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:29+00:00"
+    "generated_at_utc": "2026-12-25T14:59:33+00:00"
   },
   {
     "n": 7,
@@ -179,7 +179,7 @@
     "drawdown_from_52w_high_pct": -1.9541,
     "rows_used": 3553,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:29+00:00"
+    "generated_at_utc": "2026-12-25T14:59:33+00:00"
   },
   {
     "n": 8,
@@ -205,7 +205,7 @@
     "drawdown_from_52w_high_pct": -1.7062,
     "rows_used": 4818,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:30+00:00"
+    "generated_at_utc": "2026-12-25T14:59:34+00:00"
   },
   {
     "n": 9,
@@ -231,7 +231,7 @@
     "drawdown_from_52w_high_pct": -13.2612,
     "rows_used": 4818,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:30+00:00"
+    "generated_at_utc": "2026-12-25T14:59:34+00:00"
   },
   {
     "n": 10,
@@ -257,7 +257,7 @@
     "drawdown_from_52w_high_pct": -7.4364,
     "rows_used": 4541,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:30+00:00"
+    "generated_at_utc": "2026-12-25T14:59:34+00:00"
   },
   {
     "n": 11,
@@ -283,7 +283,7 @@
     "drawdown_from_52w_high_pct": -2.241,
     "rows_used": 4541,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:31+00:00"
+    "generated_at_utc": "2026-12-25T14:59:35+00:00"
   },
   {
     "n": 12,
@@ -309,7 +309,7 @@
     "drawdown_from_52w_high_pct": -2.5624,
     "rows_used": 4818,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:31+00:00"
+    "generated_at_utc": "2026-12-25T14:59:35+00:00"
   },
   {
     "n": 13,
@@ -335,7 +335,7 @@
     "drawdown_from_52w_high_pct": -3.8269,
     "rows_used": 4191,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:31+00:00"
+    "generated_at_utc": "2026-12-25T14:59:35+00:00"
   },
   {
     "n": 14,
@@ -361,7 +361,7 @@
     "drawdown_from_52w_high_pct": -1.1007,
     "rows_used": 4771,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:32+00:00"
+    "generated_at_utc": "2026-12-25T14:59:35+00:00"
   },
   {
     "n": 15,
@@ -387,7 +387,7 @@
     "drawdown_from_52w_high_pct": null,
     "rows_used": 0,
     "error": "{\"XTPX.DE/rows_from_yfinance\": \"empty yfinance result\", \"XTPX.DE/rows_from_yahoo_chart\": \"query1.finance.yahoo.com HTTP 404: {\\\"chart\\\":{\\\"result\\\":null,\\\"error\\\":{\\\"code\\\":\\\"Not Found\\\",\\\"description\\\":\\\"No data found, symbol may be delisted\\\"}}}; query2.finance.yahoo.com HTTP 404: {\\\"chart\\\":{\\\"result\\\":null,\\\"error\\\":{\\\"code\\\":\\\"Not Found\\\",\\\"description\\\":\\\"No data found, symbol may be delisted\\\"}}}\"}",
-    "generated_at_utc": "2026-12-24T14:59:38+00:00"
+    "generated_at_utc": "2026-12-25T14:59:42+00:00"
   },
   {
     "n": 16,
@@ -413,7 +413,7 @@
     "drawdown_from_52w_high_pct": -21.3873,
     "rows_used": 3178,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:38+00:00"
+    "generated_at_utc": "2026-12-25T14:59:42+00:00"
   },
   {
     "n": 17,
@@ -439,7 +439,7 @@
     "drawdown_from_52w_high_pct": -21.4784,
     "rows_used": 1900,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:39+00:00"
+    "generated_at_utc": "2026-12-25T14:59:42+00:00"
   },
   {
     "n": 18,
@@ -465,7 +465,7 @@
     "drawdown_from_52w_high_pct": -11.7653,
     "rows_used": 2168,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:39+00:00"
+    "generated_at_utc": "2026-12-25T14:59:43+00:00"
   },
   {
     "n": 19,
@@ -491,7 +491,7 @@
     "drawdown_from_52w_high_pct": null,
     "rows_used": 0,
     "error": "{\"ICHN.L/rows_from_yfinance\": \"empty yfinance result\", \"ICHN.L/rows_from_yahoo_chart\": \"query1.finance.yahoo.com HTTP 404: {\\\"chart\\\":{\\\"result\\\":null,\\\"error\\\":{\\\"code\\\":\\\"Not Found\\\",\\\"description\\\":\\\"No data found, symbol may be delisted\\\"}}}; query2.finance.yahoo.com HTTP 404: {\\\"chart\\\":{\\\"result\\\":null,\\\"error\\\":{\\\"code\\\":\\\"Not Found\\\",\\\"description\\\":\\\"No data found, symbol may be delisted\\\"}}}\"}",
-    "generated_at_utc": "2026-12-24T14:59:45+00:00"
+    "generated_at_utc": "2026-12-25T14:59:49+00:00"
   },
   {
     "n": 20,
@@ -517,7 +517,7 @@
     "drawdown_from_52w_high_pct": -27.1288,
     "rows_used": 4540,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:46+00:00"
+    "generated_at_utc": "2026-12-25T14:59:49+00:00"
   },
   {
     "n": 21,
@@ -543,7 +543,7 @@
     "drawdown_from_52w_high_pct": -32.4547,
     "rows_used": 4536,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:46+00:00"
+    "generated_at_utc": "2026-12-25T14:59:50+00:00"
   },
   {
     "n": 22,
@@ -569,7 +569,7 @@
     "drawdown_from_52w_high_pct": -4.8874,
     "rows_used": 4425,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:46+00:00"
+    "generated_at_utc": "2026-12-25T14:59:50+00:00"
   },
   {
     "n": 23,
@@ -595,7 +595,7 @@
     "drawdown_from_52w_high_pct": -8.8182,
     "rows_used": 1132,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:47+00:00"
+    "generated_at_utc": "2026-12-25T14:59:50+00:00"
   },
   {
     "n": 24,
@@ -621,7 +621,7 @@
     "drawdown_from_52w_high_pct": -25.9561,
     "rows_used": 4751,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:47+00:00"
+    "generated_at_utc": "2026-12-25T14:59:50+00:00"
   },
   {
     "n": 25,
@@ -647,7 +647,7 @@
     "drawdown_from_52w_high_pct": -29.3342,
     "rows_used": 3968,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:47+00:00"
+    "generated_at_utc": "2026-12-25T14:59:50+00:00"
   },
   {
     "n": 26,
@@ -660,20 +660,20 @@
     "yahoo_ticker": "BTC-EUR",
     "status": "ok",
     "source": "yfinance.download",
-    "latest_date": "2026-12-24",
-    "latest_close": 45734.058594,
+    "latest_date": "2026-12-25",
+    "latest_close": 46257.78125,
     "all_time_high_date": "2025-10-06",
     "all_time_high": 107745.132812,
-    "drawdown_from_high_pct": -57.5535,
+    "drawdown_from_high_pct": -57.0674,
     "all_time_close_high_date": "2025-10-06",
     "all_time_close_high": 106538.164062,
-    "drawdown_from_close_high_pct": -57.0726,
+    "drawdown_from_close_high_pct": -56.581,
     "week_52_high_date": "2026-01-14",
     "week_52_high": 84056.09375,
-    "drawdown_from_52w_high_pct": -45.591,
-    "rows_used": 4482,
+    "drawdown_from_52w_high_pct": -44.968,
+    "rows_used": 4483,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:47+00:00"
+    "generated_at_utc": "2026-12-25T14:59:51+00:00"
   },
   {
     "n": 27,
@@ -686,19 +686,19 @@
     "yahoo_ticker": "ETH-EUR",
     "status": "ok",
     "source": "yfinance.download",
-    "latest_date": "2026-12-24",
-    "latest_close": 1469.939941,
+    "latest_date": "2026-12-25",
+    "latest_close": 1472.530029,
     "all_time_high_date": "2021-11-16",
     "all_time_high": 4300.855469,
-    "drawdown_from_high_pct": -65.8221,
+    "drawdown_from_high_pct": -65.7619,
     "all_time_close_high_date": "2021-11-08",
     "all_time_close_high": 4152.46582,
-    "drawdown_from_close_high_pct": -64.6008,
+    "drawdown_from_close_high_pct": -64.5384,
     "week_52_high_date": "2026-01-14",
     "week_52_high": 2915.042725,
-    "drawdown_from_52w_high_pct": -49.574,
-    "rows_used": 3331,
+    "drawdown_from_52w_high_pct": -49.4851,
+    "rows_used": 3332,
     "error": null,
-    "generated_at_utc": "2026-12-24T14:59:48+00:00"
+    "generated_at_utc": "2026-12-25T14:59:51+00:00"
   }
 ]
