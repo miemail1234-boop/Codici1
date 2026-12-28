@@ -1,81 +1,19 @@
 <!doctype html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0a1423">
-<title>Patrimonio · Dashboard indipendente</title>
-<link rel="stylesheet" href="styles.css">
-<script src="../vendor/supabase.js" defer></script>
-<script src="app.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Patrimonio · accesso privato</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="site-head">
- <div class="shell head-inner"><div><div class="eyebrow"><span class="status-dot"></span> PATRIMONIO / LIFEOS</div><h1>Il tuo patrimonio, senza rumore.</h1><p>Una vista indipendente. Dati riservati da Supabase.</p></div><div class="head-actions"><a class="button ghost" href="../invest-tracker/" target="_blank" rel="noopener">Invest Tracker originale ↗</a><button id="reload" class="button primary" type="button">↻ Aggiorna</button></div></div>
-</header>
-<main class="shell">
- <section id="auth" class="panel auth-note"><h2>Connessione protetta</h2><p>Verifica della sessione Supabase…</p></section>
- <div id="dashboard" hidden>
-  <section class="hero panel">
-   <div class="hero-copy"><div class="section-kicker">PATRIMONIO FINANZIARIO COMPLESSIVO</div><div id="totalWealth" class="hero-value">—</div><p id="asOf" class="muted">Ultimi dati disponibili</p><div id="accountCards" class="accounts"></div></div>
-   <div class="hero-visual"><div id="donut" class="donut" role="img" aria-label="Distribuzione patrimoniale"><div class="donut-hole"><div>INVESTITO</div><strong id="investedShare">—</strong></div></div><div id="allocationLegend" class="allocation-legend"></div></div>
-  </section>
-  <section class="metric-grid" aria-label="Rendimento">
-    <article class="panel metric"><span>Rendimento lordo annualizzato</span><strong id="grossRate">—</strong><small>XIRR conti broker · flussi esterni inclusi</small></article>
-    <article class="panel metric"><span>Rendimento netto annualizzato parziale</span><strong id="netRate">—</strong><small>Stima imposte sulle sole posizioni aperte</small></article>
-    <article class="panel metric"><span>Risultato netto parziale dei broker</span><strong id="netGain">—</strong><small>Da flussi broker · non patrimonio totale</small></article>
-    <article class="panel metric"><span>Media storica mensile del risultato</span><strong id="monthlyGain">—</strong><small>Media aritmetica, NON reddito mensile</small></article>
-  </section>
-  <div class="context-note"><span id="taxNote">Imposte stimate sulle plusvalenze positive delle posizioni attualmente aperte al 26%; fiscalità storica e aliquote speciali da verificare.</span></div>
-  <section class="panel chart-panel">
-    <div class="section-header"><div><div class="section-kicker">EVOLUZIONE</div><h2>Patrimonio e rendimento nel tempo</h2><p class="muted">Dal 19 settembre 2023 · solo dati osservati; capitale conferito e valore di mercato sono serie diverse.</p></div><div class="chart-selectors"><label>Serie <select id="seriesSelect"><option value="broker" selected>Conti broker · valore e versamenti</option><option value="global">Patrimonio globale</option><option value="invested">Solo titoli</option><option value="netgain">Risultato broker netto parziale</option><option value="capital">Capitale netto conferito ai broker</option><option value="house">Casa: beneficio economico ipotetico</option></select></label><label>Visualizza <select id="chartMode"><option value="value">Importi €</option><option value="return">Rendimento %</option></select></label></div></div>
-    <div id="chartLegend" class="chart-legend"></div>
-    <div id="chartWrap" class="chart-wrap"><svg id="performanceChart" viewBox="0 0 920 320" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Andamento del patrimonio"></svg><div id="chartTooltip" class="chart-tooltip" hidden></div></div>
-    <p id="chartCoverage" class="coverage-note"></p><p id="chartCompareWarning" class="coverage-note"></p>
-  </section>
-  <section class="two-col">
-   <article class="panel"><div class="section-kicker">POSIZIONI</div><h2>Allocazione per strumento</h2><div id="holdingsTable" class="holdings"></div></article>
-   <article class="panel housing">
-     <div class="section-kicker">BENCHMARK IMMOBILIARE</div>
-     <h2>Se avessi comprato casa nel 2023?</h2>
-     <p class="muted">Abitazione principale acquistata in contanti: 250.000 € · Affitto evitato: 940 €/mese.</p>
-     <div class="market-highlight"><div><span>Monza · rivalutazione prezzi richiesti</span><strong id="marketChange">—</strong></div><small id="marketPeriod">Idealista · settembre 2023 – ultimo mese disponibile</small></div>
-     <div class="benchmark">
-       <div><span>Valore teorico della casa oggi</span><strong id="houseImpliedValue">—</strong></div>
-       <div><span>Plusvalore immobiliare stimato</span><strong id="houseAppreciation">—</strong></div>
-       <div><span>Affitto teoricamente evitato</span><strong id="savedRent">—</strong></div>
-       <div><span>Beneficio con casa invariata</span><strong id="flatHouse">—</strong></div>
-       <div class="benchmark-total"><span>Beneficio teorico complessivo</span><strong id="appreciatedHouse">—</strong></div>
-     </div>
-     <div class="house-controls">
-       <label for="houseMode">Origine della rivalutazione
-        <select id="houseMode"><option value="market">Dati mensili Idealista, Monza</option><option value="scenario">Simulazione personalizzata</option></select></label>
-       <div id="houseScenarioControls" hidden><label for="houseGrowth">Rivalutazione annua simulata: <strong id="houseGrowthValue">+2,0%</strong></label>
-        <input id="houseGrowth" type="range" min="-3" max="8" step="0.5" value="2" aria-label="Rivalutazione annua ipotetica dell'immobile"></div>
-       <div class="house-cost-grid"><label>Costi iniziali acquisto (€)<input id="purchaseCosts" type="number" min="0" step="100" placeholder="Non stimati"></label><label>Costi mensili proprietario (€)<input id="ownerCosts" type="number" min="0" step="10" placeholder="Non stimati"></label></div>
-       <small>Costi facoltativi, validi solo per questa simulazione: non sono salvati.</small>
-     </div>
-     <p id="houseCaveat" class="small">I prezzi richiesti non sono prezzi effettivi di compravendita.</p>
-     <a id="houseSource" class="source-link" target="_blank" rel="noopener" href="https://www.idealista.it/sala-stampa/report-prezzo-immobile/vendita/lombardia/monza-brianza/monza/storico/">Fonte: storico dei prezzi richiesti Idealista, Comune di Monza ↗</a>
-   </article>
-  </section>
-  <section class="panel ledger" aria-label="Cronologia degli strumenti">
-    <div class="section-header"><div><div class="section-kicker">STORICO DOCUMENTALE</div><h2>Operazioni per singolo strumento</h2><p id="assetHistoryStats" class="muted">Caricamento operazioni…</p></div></div>
-    <div class="filters"><label>Strumento e conto<select id="assetHistorySelect"><option value="all">Tutti gli strumenti</option></select></label></div>
-    <p class="coverage-note">Operazioni documentate nei movimenti importati: quantità, importo contabile e data. I prezzi di esecuzione e la completezza storica non sono certificati; i codici XF identificano criptoattività nel registro Trade Republic. Nessun movimento viene scritto o modificato.</p>
-    <div class="ledger-header"><span>Data / Conto</span><span>Strumento e quantità</span><span>Importo contabile</span></div>
-    <div id="assetHistory" class="movement-list"></div>
-  </section>
-  <section class="panel ledger">
-    <div class="section-header"><div><div class="section-kicker">REGISTRO UNIFICATO</div><h2>Tutti i movimenti</h2><p id="movementStats" class="muted">Caricamento movimenti…</p></div></div>
-    <div class="filters"><label>Conto<select id="accountFilter"><option value="all">Tutti i conti</option><option>Scalable Capital</option><option>Trade Republic</option><option>Fineco</option></select></label><label>Tipo<select id="kindFilter"><option value="all">Tutti i tipi</option></select></label><label>Ricerca<input id="movementSearch" type="search" placeholder="Strumento, descrizione, importo…"></label><label class="checkbox"><input type="checkbox" id="showPersonal"><span>Mostra spese e movimenti quotidiani</span></label></div>
-    <div class="ledger-header"><span>Data / Conto</span><span>Movimento</span><span>Importo</span></div>
-    <div id="movements" class="movement-list"></div>
-    <div class="ledger-bottom"><button id="loadMore" class="button ghost" type="button" hidden>Mostra altri movimenti</button></div>
-  </section>
-  <section class="panel transparency"><div class="section-kicker">METODOLOGIA E CONTROLLI</div><h2>Che cosa è verificato</h2><div id="methodology"></div></section>
- </div>
- <footer><span>Dashboard autonoma in sola lettura · dati privati Supabase · versione 1.1</span><span>Invest Tracker originale preservato</span></footer>
-</main>
+  <header class="topbar"><div class="shell head-inner"><div class="eyebrow">PATRIMONIO / LIFEOS</div></div></header>
+  <main class="shell">
+    <section class="panel auth-note">
+      <h1>Patrimonio si è spostato</h1>
+      <p>Questa pagina non carica più dati. Per il registro e i grafici, apri la web app privata dal link salvato nel tuo account.</p>
+    </section>
+  </main>
 </body>
 </html>
