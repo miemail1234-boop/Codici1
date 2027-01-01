@@ -1,17 +1,17 @@
 # BTD radar drawdowns
 
-Generato UTC: 2026-12-31T15:35:42+00:00
+Generato UTC: 2027-01-01T15:57:53+00:00
 
 Asset riusciti: 25 / 27
 
 | # | Asset | Categoria | Ticker | ISIN | Ultimo close | Data | ATH 52w | DD 52w | ATH assoluto | DD assoluto |
 |---:|---|---|---|---|---:|---|---:|---:|---:|---:|
-| 27 | Ethereum | Crypto | `ETH-EUR` | da verificare | 1539.98999 | 2026-12-31 | 2915.042725 | -47.1709% | 4300.855469 | -64.1934% |
-| 26 | Bitcoin | Crypto | `BTC-EUR` | da verificare | 47524.519531 | 2026-12-31 | 84056.09375 | -43.4609% | 107745.132812 | -55.8917% |
+| 27 | Ethereum | Crypto | `ETH-EUR` | da verificare | 1531.880005 | 2027-01-01 | 2915.042725 | -47.4491% | 4300.855469 | -64.382% |
+| 26 | Bitcoin | Crypto | `BTC-EUR` | da verificare | 46546.511719 | 2027-01-01 | 84056.09375 | -44.6245% | 107745.132812 | -56.7994% |
 | 21 | MSCI Korea | Asia tech | `IKOR.L` | da verificare | 7889.25 | 2026-12-31 | 11932.0 | -33.8816% | 11932.0 | -33.8816% |
 | 25 | Oro | Real asset | `SGLN.L` | da verificare | 5426.0 | 2026-12-31 | 7810.0 | -30.525% | 7810.0 | -30.525% |
 | 20 | MSCI Taiwan | Asia tech | `ITWN.L` | da verificare | 12360.0 | 2026-12-31 | 16617.0 | -25.6183% | 16617.0 | -25.6183% |
-| 24 | Rio Tinto / Materials | Materials | `RIO.PA` | da verificare | 23.93 | 2026-12-31 | 31.9 | -24.9843% | 31.9 | -24.9843% |
+| 24 | Rio Tinto / Materials | Materials | `RIO.PA` | da verificare | 23.85 | 2026-12-31 | 31.9 | -25.2351% | 31.9 | -25.2351% |
 | 17 | Emerging Markets ex China | Emergenti | `EMXC.L` | da verificare | 40.294998 | 2026-12-31 | 51.610001 | -21.9241% | 51.610001 | -21.9241% |
 | 16 | MSCI Emerging Markets | Emergenti | `EIMI.L` | da verificare | 47.450001 | 2026-12-31 | 60.549999 | -21.635% | 60.549999 | -21.635% |
 | 18 | MSCI India | Emergenti paese | `NDIA.L` | da verificare | 9.179 | 2026-12-31 | 10.48 | -12.4141% | 10.742 | -14.5504% |
